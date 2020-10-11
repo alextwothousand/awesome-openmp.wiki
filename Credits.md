@@ -1,0 +1,1 @@
+Credits go to the open.mp team for their logo.
